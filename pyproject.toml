@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "openmcp-guard"
+version = "0.1.0"
+description = "Deterministic security contract tests for MCP infrastructure"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = ["mcp>=1.29,<2", "PyYAML>=6,<7", "anyio>=4,<5"]
+[project.scripts]
+openmcp-guard = "openmcp_guard.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
