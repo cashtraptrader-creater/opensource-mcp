@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 — regression comparison and CI hardening
+
+- Compare complete JSON reports by canonical contract digest, case IDs and validated decisions.
+- Report new regressions, improvements and existing failures; reject inconsistent/incomplete evidence.
+- Pin CI action commit revisions; configure weekly dependency checks and Dependabot.
+- Add an exact-runtime dependency audit and restrictive, offline Docker fixture test in CI.
+- External gateway support remains planned.
+
 ## 0.2.0 — security and reliability hardening
 
 - Fail closed for unexpected, malformed, duplicate-key, replaced, truncated or late execution evidence; enforce bounded journal reads.

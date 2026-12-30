@@ -7,3 +7,6 @@ dist/
 report.json
 guard.yaml
 !examples/guard.yaml
+runtime-requirements.txt
+.venv-audit/
+.venv-runtime/

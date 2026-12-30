@@ -1,0 +1,14 @@
+*
+!runtime-requirements.txt
+!pyproject.toml
+!README.md
+!LICENSE
+!src/
+!src/**
+!examples/
+!examples/guard.yaml
+!scripts/
+!scripts/container_smoke.py
+**/__pycache__
+**/*.pyc
+**/*.egg-info
