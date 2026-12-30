@@ -1,5 +1,5 @@
 # Development/test fixture only. Build with the CI-generated runtime-requirements.txt.
-FROM python:3.12-slim
+FROM python:3.15-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HOME=/tmp TMPDIR=/tmp
 WORKDIR /app
 COPY runtime-requirements.txt /app/runtime-requirements.txt
